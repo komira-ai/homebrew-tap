@@ -5,19 +5,19 @@ class Tierstore < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/komira-ai/tierstore/releases/download/v0.3.218/tierstore-0.3.218-macos-arm64.tar.gz"
-      sha256 "cc7c077eea42e2750e5d14e0475c9c0027ee6aade8f7df94888ee7bb215bdde6"
+      url "https://github.com/komira-ai/tierstore/releases/download/v0.3.223/tierstore-0.3.223-macos-arm64.tar.gz"
+      sha256 "a5e8c35b47af4836f4bd4e29c2e65a3d86e568b4c5664716e85e759aea1ae0b8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/komira-ai/tierstore/releases/download/v0.3.218/tierstore-0.3.218-linux-aarch64.tar.gz"
-      sha256 "357ce4d7bbd516b70c62ef415f2ac0396c6904c7dac96b800da136c48eff7713"
+      url "https://github.com/komira-ai/tierstore/releases/download/v0.3.223/tierstore-0.3.223-linux-aarch64.tar.gz"
+      sha256 "c43114aa4211b552d0bb62f5a4544a4f01632b40e67fc4448f695eca9201f740"
     end
     on_intel do
-      url "https://github.com/komira-ai/tierstore/releases/download/v0.3.218/tierstore-0.3.218-linux-x86_64.tar.gz"
-      sha256 "5fabfb80a026531665a23eafeaa2effb915b1f1f2d7ae3ae447f98ebd063466d"
+      url "https://github.com/komira-ai/tierstore/releases/download/v0.3.223/tierstore-0.3.223-linux-x86_64.tar.gz"
+      sha256 "57ca31f77975ed4add16345166db6d03e1a67eafbf0c9c239106820c05721301"
     end
   end
 
