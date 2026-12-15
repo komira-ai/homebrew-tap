@@ -5,19 +5,19 @@ class Mopm < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/komira-ai/mopm/releases/download/v0.0.155/mopm-0.0.155-macos-arm64.tar.gz"
-      sha256 "caedc14b99f4fc0392d58b02fc5d4c7646529ed4c270af46fb1367b19ae0078e"
+      url "https://github.com/komira-ai/mopm/releases/download/v0.0.167/mopm-0.0.167-macos-arm64.tar.gz"
+      sha256 "d4c90db92f9f8c8a5107c7815456bce41e97231fb6a8e32c197c49ce1c44f9a3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/komira-ai/mopm/releases/download/v0.0.155/mopm-0.0.155-linux-aarch64.tar.gz"
-      sha256 "6653f509bfcb1390ae07059bbf196681b3dc981c044d4175583ac38054144929"
+      url "https://github.com/komira-ai/mopm/releases/download/v0.0.167/mopm-0.0.167-linux-aarch64.tar.gz"
+      sha256 "f184799c5f5cae591725f822655b5822a9454cab78d573cec50473285e9cb72d"
     end
     on_intel do
-      url "https://github.com/komira-ai/mopm/releases/download/v0.0.155/mopm-0.0.155-linux-x86_64.tar.gz"
-      sha256 "9bd88cd1a8ba849dd6d87f23901dc811e2ba560d88ad33f4cdeddc20ccfb80ad"
+      url "https://github.com/komira-ai/mopm/releases/download/v0.0.167/mopm-0.0.167-linux-x86_64.tar.gz"
+      sha256 "cccc71fc67c825c34c3f4dc76aa19f8a859012219381c3ad6bf794d89d069965"
     end
   end
 
