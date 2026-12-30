@@ -5,19 +5,19 @@ class Buildrules < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/komira-ai/buildrules/releases/download/v0.0.95/buildrules-cli-0.0.95-macos-arm64.tar.gz"
-      sha256 "5eb971651fe84049d38cf90fc73c8fb273376f02d35de36c0c5a71d684e0069a"
+      url "https://github.com/komira-ai/buildrules/releases/download/v0.0.121/buildrules-cli-0.0.121-macos-arm64.tar.gz"
+      sha256 "11acb3ac4e1614626015bd83ab006633649c8a37ed1c8d86ec4dd6667f72d448"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/komira-ai/buildrules/releases/download/v0.0.95/buildrules-cli-0.0.95-linux-aarch64.tar.gz"
-      sha256 "351faa4b899d5fb641f42e3e3c2545ef4dfd5554f2ec83d02ae45cd5c53a738e"
+      url "https://github.com/komira-ai/buildrules/releases/download/v0.0.121/buildrules-cli-0.0.121-linux-aarch64.tar.gz"
+      sha256 "6074db32a13485bf7785fe381090c3d1c915bb2efadc21cceafa2f509dfe0f4c"
     end
     on_intel do
-      url "https://github.com/komira-ai/buildrules/releases/download/v0.0.95/buildrules-cli-0.0.95-linux-x86_64.tar.gz"
-      sha256 "f93cb6d49275ece6029c6a5b61957c0c0403617b433266cc620f3866ebd73b61"
+      url "https://github.com/komira-ai/buildrules/releases/download/v0.0.121/buildrules-cli-0.0.121-linux-x86_64.tar.gz"
+      sha256 "bd3a856b5b982219cdd8d2dfb7f3b6a9de8b26d4ca32d07e1700494ad33ad9a7"
     end
   end
 
